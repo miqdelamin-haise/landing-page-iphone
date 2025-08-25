@@ -5,7 +5,7 @@
 }
 body {
     font-family: "inter", sans-serif;
-    background-color: #f5f5f7;
+    background-color: #f3ebeb;
     color: #12121f;
     line-height: 1.5;
 }
@@ -16,7 +16,7 @@ body {
 }
 /* STYLING-HEADER */
 .main-header {
-    background-color: rgba(255, 255, 255, 0.8);
+    background-color: transparent;
     backdrop-filter: blur(10px);
     padding: 15px 0;
     position: sticky;
@@ -24,8 +24,155 @@ body {
     z-index: 10;
     border-bottom: 1px solid #dddd;
 }
-.main-header.container {
+.main-header .container {
     display: flex;
     justify-content: space-between;
     align-items: center;
+}
+.logo {
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: 600;
+    color: black;
+
+}
+.main-nav ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    align-items: center;
+}
+.main-nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    padding: 4px 6px;
+    transition: color 0.3s ease-in-out;
+    align-items: center;
+}
+.main-nav a:hover {
+    color: blue;;
+}
+/* STYLING-BUTTONS */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: transform 0.3s ease-in-out;
+}
+a.btn-nav {
+    background-color: rgb(4, 4, 255);
+    color: white;
+    transition: all 0.3s ease-in-out;
+    border-radius: 5px;
+}
+a.btn-nav:hover {
+    background-color: rgb(3, 19, 101);
+    color: rgb(255, 255, 255);
+}
+.btn-primary {
+    background-color: rgb(4, 4, 255);
+    color: white;
+    margin-right: 15px;
+    transition: all 0.3s;
+}
+.btn-secondary {
+    background-color: rgb(183, 176, 176);
+    color: black;
+}
+.btn-primary:hover {
+    transform: scale(1.05);
+}
+.btn-secondary:hover {
+    transform: scale(1.05);
+}
+/* STYLING-HERO-SECTION */
+.hero-section {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.hero-text {
+    flex: 1;
+    text-align: left;
+}
+
+.hero-text h1 {
+    font-size: 64px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.hero-text h2 {
+    font-size: 42px;
+    font-weight: 64px;
+    margin-bottom: 20px;
+}
+.hero-text p {
+    font-size: 24px;
+    max-width: 450px;
+    margin-bottom: 16px;
+    color: black
+}
+.hero-image {
+    flex: 1;
+}
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+}
+
+/*STYLING-FOOTER */
+.features-section {
+    background-color: rgb(255, 255, 255);
+    padding: 80px 0;
+    text-align: center;
+}
+.section-tittle {
+    font-size: 48px;
+    font-weight: 600;
+    margin-bottom: 60px;
+}
+.features-grid {
+    display: flex;
+    gap: 30px;
+}
+
+.features-card {
+    background-color: rgb(164, 163, 163);
+    padding: 40px;
+    border-radius: 20px;
+    flex: 1; /* Membuat  ketiga kartu memiliki lebar yang sama */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.features-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 20px 30px rgba(0, 0, 0, 0.1);
+    
+}
+
+.features-icon {
+    height: 60px;
+    margin-bottom: 20px;
+}
+
+.features-card {
+    font-size: 24px;
+    font-weight: 500;
+}
+/* STYLING_FOOTER */
+.main-footer {
+    padding: 40px 0;
+    text-align: center;
+    font-size: 14px;
+    color: #6e6e73;
+    
 }
