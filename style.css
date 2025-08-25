@@ -65,7 +65,7 @@ body {
 a.btn-nav {
     background-color: rgb(4, 4, 255);
     color: white;
-    transition: all 0.3s ease-in-out;
+    transition: all 0.3s ;
     border-radius: 5px;
 }
 a.btn-nav:hover {
@@ -154,9 +154,7 @@ a.btn-nav:hover {
 }
 
 .features-card:hover {
-    transform: translateY(-10px);
-    box-shadow: 20px 30px rgba(0, 0, 0, 0.1);
-    
+    transform: translateY(-10px);    
 }
 
 .features-icon {
@@ -174,5 +172,5 @@ a.btn-nav:hover {
     text-align: center;
     font-size: 14px;
     color: #6e6e73;
-    
+
 }
